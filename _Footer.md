@@ -3,7 +3,7 @@
 ### 模式控制
 ```
 topic: /IRbaby/${MAC}/set/${file_name}/mode
-payload: auto, cool, heat, fan, dry, off
+payload: auto (auto, cool, heat, fan, dry, off)
 ```
 ### 模式状态
 ```
